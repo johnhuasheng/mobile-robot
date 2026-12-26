@@ -1,0 +1,4 @@
+model saved
+PID: rmse_p=19.60 mm  max_p=42.18 mm  max_p_slip=42.13  max_p_ext=24.77  rmse_th=2.223 deg  max_th=4.031
+ISMC: rmse_p=2.51 mm  max_p=8.36 mm  max_p_slip=5.31  max_p_ext=5.67  rmse_th=0.271 deg  max_th=1.079
+done

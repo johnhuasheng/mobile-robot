@@ -1,0 +1,8 @@
+figure8_ref: sim 6.6 s | max|tau| = 7.594 N*m (dyn 7.103, wheel-J 0.3684, roll 0.123) | max P = 121.7 W | max|Fx_b| = 277.83 N
+   t>=2s: max|tau| = 0.212 N*m, rms|tau| = 0.128, max|w| = 16.0 rad/s, max P = 2.4 W
+accel: sim 0.8 s | max|tau| = 0.386 N*m (dyn 0.250, wheel-J 0.0125, roll 0.123) | max P = 5.0 W | max|Fx_b| = 20.03 N
+   t>=2s: max|tau| = 0.249 N*m, rms|tau| = 0.111, max|w| = 6.0 rad/s, max P = 0.8 W
+figure8_ismc: sim 0.9 s | max|tau| = 2.137 N*m (dyn 1.915, wheel-J 0.0996, roll 0.123) | max P = 21.6 W | max|Fx_b| = 130.70 N
+   t>=2s: max|tau| = 1.358 N*m, rms|tau| = 0.234, max|w| = 17.3 rad/s, max P = 21.5 W
+accel check: mean Fx_b = 20.00 N, m_tot*a = 20.00 N
+done

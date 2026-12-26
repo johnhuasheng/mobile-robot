@@ -1,0 +1,5 @@
+arduino-cli 重新编译记录（2026-12-11 13:02）
+arduino-cli  Version: 1.4.1 Commit: e39419312 Date: 2026-01-19T16:12:56Z
+命令：arduino-cli compile -b arduino:avr:mega mecanum_ctrl_v2
+Sketch uses 14914 bytes (5%) of program storage space. Maximum is 253952 bytes.
+Global variables use 2700 bytes (32%) of dynamic memory, leaving 5492 bytes for local variables. Maximum is 8192 bytes.
